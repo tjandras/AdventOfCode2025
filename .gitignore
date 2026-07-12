@@ -1,0 +1,32 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# .NET / tooling
+.dotnet-home/
+*.user
+*.suo
+.vs/
+.vscode/
+project.lock.json
+artifacts/
+[Tt]est[Rr]esults/
+*.trx
+
+# Rider / JetBrains
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Real puzzle inputs are personal; keep them out of version control,
+# but do track the committed *.sample.txt files used by tests.
+src/AdventOfCode2025/inputs/*.txt
+!src/AdventOfCode2025/inputs/*.sample.txt
